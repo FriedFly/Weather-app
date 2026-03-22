@@ -1,7 +1,6 @@
 # Simple Python Weather App 🌤️
 
 A small Python project that fetches the current weather for any city using a **free API** (Open-Meteo).  
-This project is beginner-friendly and was built step by step to help learn Python and working with APIs.
 
 ---
 
@@ -11,7 +10,6 @@ This project is beginner-friendly and was built step by step to help learn Pytho
 - Fetch latitude and longitude using the **Open-Meteo Geocoding API**
 - Fetch current weather using the **Open-Meteo Forecast API**
 - Display temperature and weather conditions in a clean format
-- Completely free — no API keys required
 
 ---
 
