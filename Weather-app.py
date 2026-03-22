@@ -1,5 +1,7 @@
 import requests
 
+
+
 city = input("Enter a City: ")
 
 url = f"https://geocoding-api.open-meteo.com/v1/search?name={city}"
@@ -15,11 +17,11 @@ if "results" in data and len(data["results"]) > 0:
     weather_url = f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&current_weather=true"
     weather_response = requests.get(weather_url)
     weather_data = weather_response.json()
-    
-    
-    print(f"City: {city}")
-    print(f"Latitude: {lat}")
-    print(f"Longitude: {lon}")
-    print(weather_data)
+
+    if "current_weather" in weather_data:
+        temperature = weather_data["current_weather"]["temperature"]
+        print(f"Current Temperature in {city}: {temperature}°C")
+    else:
+        print("Weather data not available") 
 else:
     print("City not found")
